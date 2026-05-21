@@ -1,0 +1,16 @@
+appId: org.wikipedia.alpha
+---
+# Flow 05: Data-driven search
+# Objetivo: flow reutilizable que recibe SEARCH_TERM y EXPECTED_TEXT via env
+# Conceptos: variables inyectadas desde runner via runFlow env:
+
+- runFlow:
+    file: ../../utils/launch_app.yaml
+
+- tapOn:
+    text: "Search Wikipedia"
+
+- inputText: ${SEARCH_TERM}
+
+- assertVisible:
+    text: ${EXPECTED_TEXT}

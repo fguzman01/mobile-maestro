@@ -1,0 +1,6 @@
+appId: org.wikipedia.alpha
+---
+# Utility: cierra el modal "Introducing Wikipedia games" si aparece
+# Se invoca condicionalmente desde otros flows con runFlow + when: visible
+
+- tapOn: "Close"

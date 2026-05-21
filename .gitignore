@@ -1,0 +1,13 @@
+# Maestro debug output
+.maestro/tests/
+
+# Reportes generados (se regeneran en CI)
+reports/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.log

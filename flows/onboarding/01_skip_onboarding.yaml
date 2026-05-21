@@ -1,0 +1,11 @@
+appId: org.wikipedia.alpha
+---
+# Flow 01: Skip onboarding
+# Objetivo: saltar la pantalla de bienvenida y verificar que llegamos a la app
+# Conceptos: runFlow (launch utility), assertVisible
+
+- runFlow:
+    file: ../../utils/launch_app.yaml
+
+- assertVisible:
+    text: "Search Wikipedia"

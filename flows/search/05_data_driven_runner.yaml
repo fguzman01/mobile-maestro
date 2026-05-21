@@ -1,0 +1,30 @@
+appId: org.wikipedia.alpha
+---
+# Runner: data-driven search — pasa datos directamente via env en runFlow
+# Fuente de datos: utils/search_terms.json (referencia documental)
+# Nota: Maestro 2.5.1 no soporta output de runScript con archivos externos,
+#       los datos se pasan inline via env: en cada runFlow
+
+- runFlow:
+    file: 05_data_driven_search.yaml
+    env:
+      SEARCH_TERM: "Chile"
+      EXPECTED_TEXT: "Chile"
+
+- runFlow:
+    file: 05_data_driven_search.yaml
+    env:
+      SEARCH_TERM: "Argentina"
+      EXPECTED_TEXT: "Argentina"
+
+- runFlow:
+    file: 05_data_driven_search.yaml
+    env:
+      SEARCH_TERM: "Python"
+      EXPECTED_TEXT: "Python (programming language)"
+
+- runFlow:
+    file: 05_data_driven_search.yaml
+    env:
+      SEARCH_TERM: "React Native"
+      EXPECTED_TEXT: "React Native"

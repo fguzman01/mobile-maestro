@@ -1,0 +1,6 @@
+[
+  { "term": "Chile", "expected": "Chile" },
+  { "term": "Argentina", "expected": "Argentina" },
+  { "term": "Python", "expected": "Python (programming language)" },
+  { "term": "React Native", "expected": "React Native" }
+]

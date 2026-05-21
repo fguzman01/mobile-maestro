@@ -1,0 +1,16 @@
+appId: org.wikipedia.alpha
+---
+# Utility: inicio estándar de Wikipedia Alpha
+# Encapsula: launchApp + skip onboarding + dismiss modales opcionales
+# Uso: invocar con runFlow al inicio de cualquier flow
+
+- launchApp:
+    clearState: true
+
+- tapOn:
+    text: "Skip"
+
+- runFlow:
+    when:
+      visible: "Join the challenge"
+    file: dismiss_anniversary_modal.yaml

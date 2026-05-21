@@ -1,0 +1,6 @@
+appId: org.wikipedia.alpha
+---
+# Utility: descarta el modal del 25 aniversario de Wikipedia si aparece
+# Se invoca condicionalmente desde otros flows con runFlow + when: visible
+
+- pressKey: Back

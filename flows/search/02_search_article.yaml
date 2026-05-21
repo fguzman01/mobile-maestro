@@ -1,0 +1,16 @@
+appId: org.wikipedia.alpha
+---
+# Flow 02: Buscar un artículo
+# Objetivo: usar el buscador y verificar resultados
+# Conceptos: runFlow (launch utility), tapOn, inputText, assertVisible
+
+- runFlow:
+    file: ../../utils/launch_app.yaml
+
+- tapOn:
+    text: "Search Wikipedia"
+
+- inputText: "Chile"
+
+- assertVisible:
+    text: "Chile"

@@ -1,0 +1,38 @@
+appId: org.wikipedia.alpha
+---
+# Flow 03: Abrir artículo y hacer scroll
+# Objetivo: abrir resultado de búsqueda y navegar dentro del artículo
+# Conceptos: runFlow (launch utility), tapOn, scroll, assertVisible
+
+- runFlow:
+    file: ../../utils/launch_app.yaml
+
+- tapOn:
+    text: "Search Wikipedia"
+
+- inputText: "Chile"
+
+- tapOn:
+    text: "Chile"
+    index: 1                # índice 0 = barra de búsqueda, índice 1 = primer resultado
+
+- runFlow:
+    when:
+      visible: "Close"      # solo ejecuta si el modal "Wikipedia Games" aparece
+    file: ../../utils/dismiss_games_modal.yaml
+
+- assertVisible:
+    text: "Chile"
+
+- scroll
+
+- scroll
+
+- tapOn:
+    text: "Contents"        # abre el panel de tabla de contenidos (botón nativo)
+
+- tapOn:
+    text: "Geography"       # salta directamente a la sección Geography
+
+- assertVisible:
+    text: "Geography"
